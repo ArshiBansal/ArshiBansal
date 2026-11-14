@@ -202,8 +202,23 @@
 <div align="left">
 <div style="display:flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
 
-<!-- Project 1: Credit Card Fraud Detection -->
+<!-- Project 1: Bitcoin Market Intelligence -->
 <div align="left">
+  <h3>Bitcoin Market Intelligence</h3>
+  <p>
+    Research-grade Bitcoin analytics playground built with notebooks + Streamlit.  
+    Full pipeline from raw OHLCV → feature engineering → chronological splits → 
+    LightGBM/CatBoost forecasting, GMM/HMM regime detection, Isolation Forest anomalies, 
+    and CUSUM change-point detection. Interactive dashboard for historical exploration only.
+  </p>
+  <p>
+    Side effects may include staring at volatility charts at 2 a.m. and questioning every “to the moon” tweet 📉🧠.
+  </p>
+  <a href="https://github.com/ArshiBansal/Bitcoin_Market_Intelligence" target="_blank">Explore the Chaos ⚡</a>
+</div>
+
+<!-- Project 2: Credit Card Fraud Detection -->
+<div align="right">
   <h3>Credit Card Fraud Detection</h3>
   <p>
     End-to-end fraud detection pipeline built entirely in Jupyter Notebooks on the classic ULB dataset. 
@@ -216,8 +231,8 @@
   <a href="https://github.com/ArshiBansal/credit_card_fraud_detection" target="_blank">Catch the Frauds 🕵️‍♂️</a>
 </div>
 
-<!-- Project 2 -->
-<div align="right">
+<!-- Project 3: Intelligent URL Threat Analyzer -->
+<div align="left">
   <h3>Intelligent URL Threat Analyzer</h3>
   <p>
     Streamlit-powered phishing detector that sniffs out shady URLs and sketchy webpages 
@@ -230,8 +245,8 @@
   <a href="https://github.com/ArshiBansal/Intelligent_URL_Threat_Analyzer" target="_blank">See the defenses 🔍</a>
 </div>
 
-<!-- Project 3 -->
-<div align="left">
+<!-- Project 4: News Pulse — Real-Time Crypto & Equity Sentiment Dashboard -->
+<div align="right">
   <h3>News Pulse — Real-Time Crypto & Equity Sentiment Dashboard</h3>
   <p>
     Built with Python, Streamlit, VADER sentiment analysis, and an unhealthy obsession with the news 📰💻.  
@@ -246,15 +261,15 @@
   <a href="https://github.com/ArshiBansal/NEWS_SENTIMENTS_ANALYSER" target="_blank">Catch the Sentiment 📰</a>
 </div>
 
-<!-- Project 4 -->
-<div align="right">
-  <h3>Stocks Analysis </h3>
-<p>
+<!-- Project 5: Stocks Analysis -->
+<div align="left">
+  <h3>Stocks Analysis</h3>
+  <p>
     A complete stock market forecasting system built with Python, Streamlit, 
     Classical Machine Learning, and Deep Learning (LSTM/GRU).  
     Monitors 65 high-profile global companies, engineers technical features, 
     compares multiple forecasting models, and evaluates them using chronological validation.
- </p>
+  </p>
   <p>
     Attempts to predict short-term price movements — while fully acknowledging 
     that the market remains unpredictable
@@ -262,21 +277,19 @@
   <a href="https://github.com/ArshiBansal/Stock_Market_Analysis" target="_blank">Check the Thrill 💀</a>
 </div>
 
-<!-- Project 5 -->
-<div align="left">
-  <h3>Real Estates Analysis </h3>
+<!-- Project 6: Real Estates Analysis -->
+<div align="right">
+  <h3>Real Estates Analysis</h3>
   <p>
     Using Power BI to predict the unpredictable world of real estate 📊.     
     Mapped profits, losses, and the types of houses people <s>actually</s> prefer. 
     Turns raw property data into insights that might make you question your life choices 🏘️🤯.
   </p>
   <p>
-    Disclaimer: the market doesn’t read my code 😅.  </p>
+    Disclaimer: the market doesn’t read my code 😅.
+  </p>
   <a href="https://github.com/ArshiBansal/Real_Estates_Analysis" target="_blank">Enter the Mansion of Madness 🏘️</a>
 </div>
-
-</div>
-<br>
 
 <p align="center" style="opacity: 0.7;">• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •</p>
 

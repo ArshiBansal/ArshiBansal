@@ -261,34 +261,19 @@
   <a href="https://github.com/ArshiBansal/NEWS_SENTIMENTS_ANALYSER" target="_blank">Catch the Sentiment 📰</a>
 </div>
 
-<!-- Project 5: Stocks Analysis -->
+<!-- Project 5: Zephyr — Stock Market Analysis -->
 <div align="left">
-  <h3>Stocks Analysis</h3>
+  <h3>Stock Market Analysis</h3>
   <p>
-    A complete stock market forecasting system built with Python, Streamlit, 
-    Classical Machine Learning, and Deep Learning (LSTM/GRU).  
-    Monitors 65 high-profile global companies, engineers technical features, 
-    compares multiple forecasting models, and evaluates them using chronological validation.
+    A research-grade Streamlit lab for investigating stocks across the US, UK, Europe, and Australia.  
+    Pulls live Yahoo Finance data, engineers technical features, then runs a full suite of experiments: 
+    naive baselines, tree models (Random Forest, XGBoost, LightGBM, Prophet…), and sequence models (LSTM/GRU).  
+    Every forecast is tested on chronological holdout data — scores and charts stay side by side so the model never gets the last word.
   </p>
   <p>
-    Attempts to predict short-term price movements — while fully acknowledging 
-    that the market remains unpredictable
+    Side effects may include overthinking every candlestick and developing a soft spot for “just one more ticker” 📊🧪.
   </p>
-  <a href="https://github.com/ArshiBansal/Stock_Market_Analysis" target="_blank">Check the Thrill 💀</a>
-</div>
-
-<!-- Project 6: Real Estates Analysis -->
-<div align="right">
-  <h3>Real Estates Analysis</h3>
-  <p>
-    Using Power BI to predict the unpredictable world of real estate 📊.     
-    Mapped profits, losses, and the types of houses people <s>actually</s> prefer. 
-    Turns raw property data into insights that might make you question your life choices 🏘️🤯.
-  </p>
-  <p>
-    Disclaimer: the market doesn’t read my code 😅.
-  </p>
-  <a href="https://github.com/ArshiBansal/Real_Estates_Analysis" target="_blank">Enter the Mansion of Madness 🏘️</a>
+  <a href="https://github.com/ArshiBansal/Stock_Market_Analysis" target="_blank">Enter the Lab ⚡</a>
 </div>
 
 <p align="center" style="opacity: 0.7;">• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •</p>

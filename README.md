@@ -199,26 +199,44 @@
   />
 </div>
 <br>
+<!-- Project 1: NumPy MLP for MNIST Digit Recognition -->
 <div align="left">
-<div style="display:flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
-
-<!-- Project 1: Bitcoin Market Intelligence -->
-<div align="left">
-  <h3>Bitcoin Market Intelligence</h3>
+  <h3>NumPy MLP for MNIST Digit Recognition</h3>
   <p>
-    Research-grade Bitcoin analytics playground built with notebooks + Streamlit.  
-    Full pipeline from raw OHLCV → feature engineering → chronological splits → 
-    LightGBM/CatBoost forecasting, GMM/HMM regime detection, Isolation Forest anomalies, 
-    and CUSUM change-point detection. Interactive dashboard for historical exploration only.
+    Built a multilayer perceptron for handwritten-digit classification entirely from scratch using NumPy.
+    Implemented forward propagation, backpropagation, softmax, cross-entropy, SGD with momentum,
+    L2 regularization, weight initialization, and model checkpointing. Includes reproducible training,
+    gradient verification, evaluation metrics, and interactive 3D visualizations.
+  </p>
+  <p>
+    Side effects may include seeing neural networks everywhere and questioning every handwritten 7 🧠🔢.
+  </p>
+  <a href="https://github.com/ArshiBansal/multilayer-perceptron-from-scratch" target="_blank">
+    Explore the Network ⚡
+  </a>
+</div>
+
+<!-- Project 2: Crypto Time-Series Analysis -->
+<div align="right">
+  <h3>Crypto Time-Series Analysis</h3>
+  <p>
+    An end-to-end Bitcoin market intelligence platform built with Python, PySpark, and Streamlit.
+    Covers data preparation, feature engineering, chronological validation, forecasting baselines,
+    LightGBM/CatBoost models, GARCH volatility, GMM/HMM regimes, anomaly detection,
+    and change-point analysis through an interactive historical data dashboard.
   </p>
   <p>
     Side effects may include staring at volatility charts at 2 a.m. and questioning every “to the moon” tweet 📉🧠.
   </p>
-  <a href="https://github.com/ArshiBansal/Bitcoin_Market_Intelligence" target="_blank">Explore the Chaos ⚡</a>
+  <a href="https://github.com/ArshiBansal/Crypto_TimeSeries_Analysis" target="_blank">
+    Explore the Chaos ⚡
+  </a>
 </div>
+<div align="left">
+<div style="display:flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
 
 <!-- Project 2: Credit Card Fraud Detection -->
-<div align="right">
+<div align="left">
   <h3>Credit Card Fraud Detection</h3>
   <p>
     End-to-end fraud detection pipeline built entirely in Jupyter Notebooks on the classic ULB dataset. 
@@ -232,7 +250,7 @@
 </div>
 
 <!-- Project 3: Intelligent URL Threat Analyzer -->
-<div align="left">
+<div align="right">
   <h3>Intelligent URL Threat Analyzer</h3>
   <p>
     Streamlit-powered phishing detector that sniffs out shady URLs and sketchy webpages 
@@ -246,7 +264,7 @@
 </div>
 
 <!-- Project 4: News Pulse — Real-Time Crypto & Equity Sentiment Dashboard -->
-<div align="right">
+<div align="left">
   <h3>News Pulse — Real-Time Crypto & Equity Sentiment Dashboard</h3>
   <p>
     Built with Python, Streamlit, VADER sentiment analysis, and an unhealthy obsession with the news 📰💻.  
@@ -262,7 +280,7 @@
 </div>
 
 <!-- Project 5: Zephyr — Stock Market Analysis -->
-<div align="left">
+<div align="right">
   <h3>Stock Market Analysis</h3>
   <p>
     A research-grade Streamlit lab for investigating stocks across the US, UK, Europe, and Australia.  

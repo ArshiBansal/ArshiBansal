@@ -147,6 +147,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" height="55" alt="Git, GitHub and Postman"/>
   <img src="https://cdn.simpleicons.org/jupyter/F37626" width="55" height="55" alt="Jupyter"/>
+  <img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="55" height="55" alt="Pytest"/>
   <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="55" height="55" alt="n8n"/>
 </p>
 
@@ -327,41 +328,6 @@
 </p>
 <br>
 
-<br>
-
-<p align="center" style="opacity: 0.7;">• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •</p>
-
-<br>
-<div align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2800&pause=900&color=B08968&center=true&vCenter=true&width=1200&height=140&multiline=true&repeat=false&lines=Future+scope%3A+building+better+things%E2%80%A6+hopefully+with+fewer+surprises+along+the+way."
-    alt="Future Scope SVG"
-  />
-</div>
-
-<img
-  src="https://github.com/ArshiBansal/ArshiBansal/blob/main/future%20scope%20pic.png"
-  width="240"
-  height="240"
-  align="right"
-/>
-
-<div>
-
-<b><i>Let’s assume this actually works out… statistically unlikely, but still on the roadmap.</i></b><br><br>
-
-<b><i>Growing as a Data Scientist</i></b> — turning complex data into something vaguely meaningful (^‿^)<br>
-<b><i>Advancing in Predictive Analytics</i></b> — building models that behave… most of the time (ʘ‿ʘ)<br>
-<b><i>Deepening AI / ML / Neural Networks expertise</i></b> — trying to understand what I’m building while building it (ಠ‿ಠ)<br>
-<b><i>Scaling with SQL & Databases</i></b> — handling data that gets messier the more I look at it (⌐■_■)<br>
-<b><i>Strengthening Business Analytics</i></b> — turning insights into decisions people might actually use (¬‿¬)<br>
-<b><i>Exploring workflow automation</i></b> — making services talk to each other while I pretend it was effortless
-<b><i>Designing cleaner data pipelines</i></b> — replacing chaos with slightly more organized chaos<br>
-<b><i>Continuous learning</i></b> — because the field updates faster than documentation does (≧◡≦)<br>
-
-</div>
-          
-<br>
 <br>
 
 <div align="center">

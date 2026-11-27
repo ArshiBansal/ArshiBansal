@@ -65,7 +65,7 @@
   <a href="https://leetcode.com/arshi_bansal/">
     <img width="50" src="https://github.com/user-attachments/assets/b5bbbafc-5929-424a-9583-40a2d8502217" />
   </a>&nbsp;&nbsp;
-  <a href="https://discord.com/users/" title="Discord: pheonix_55022">
+  <a href="https://discord.com/users/1329484860347121736" title="Discord: pheonix_55022">
     <img width="50" src="https://skillicons.dev/icons?i=discord" />
   </a>
 </p>
@@ -118,7 +118,7 @@
 
 <b><i>Data Science & Machine Learning I feed caffeine to (◠‿◠) :</i></b><br><br>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" height="55" alt="Python, TensorFlow, PyTorch, Keras and Scikit-learn"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" height="55" alt="Python, TensorFlow, PyTorch, Keras and Scikit-learn"/>
   <img src="https://cdn.simpleicons.org/pandas/150458" height="55" width="55" alt="Pandas"/>
   <img src="https://cdn.simpleicons.org/numpy/013243" height="55" width="55" alt="NumPy"/>
 </p>
